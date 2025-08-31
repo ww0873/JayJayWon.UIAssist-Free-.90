@@ -1,0 +1,64 @@
+{ 
+   "licenseType" : "CC BY-NC-SA", 
+   "creatorName" : "JayJayWon", 
+   "packageName" : "UIAssist(Free)", 
+   "standardReferenceVersionOption" : "Latest", 
+   "scriptReferenceVersionOption" : "Exact", 
+   "description" : "UIAssist v2.29.0 (Free)\r\nUIAssist allows users to setup rapidly accessible short cuts that perform configurable actions such as loading appearance and clothing presets. Actions can dynamically be applied to the Atom that the user is looking at.\r\nThis is the free variant of the plugin which contains most of the core functionality. Differences available with the Patron version are detailed on the JayJayWon Patreon site ", 
+   "credits" : "", 
+   "instructions" : "Load this plugin as a Session plugin. Setup buttons in the plugin UI and then activate using the Wrist Clock UI in VR or using the HUD Clock in the lower right screen corner for Desktop mode.\r\nDetailed instructions on JayJayWon Patreon site.", 
+   "promotionalLink" : "https://www.patreon.com/JayJayWon", 
+   "programVersion" : "1.22.0.12", 
+   "contentList" : [ 
+      "Custom/Scripts/JayJayWon/UIAssist/UIAssist(Free).cslist", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/Targetting.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/GameControlUI.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/Enums.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAButtonStorables.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/PluginUI.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/PluginInterop.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/PluginUIHelp.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/JSONStorableExtensions.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAStorables.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/Utils.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAConsts.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAProfile.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/PatreonFeaturesDisabled.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAButtonStorables.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAProfile.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/PluginUIHelp.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/PluginUI.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/Enums.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/Utils.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAStorables.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAConsts.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/PatreonFeaturesDisabled.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/GameControlUI.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/JSONStorableExtensions.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAssist.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/Targetting.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/PluginInterop.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/UIAssist.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/UIAssist.jpg", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/BrowserAssistInterop.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/BrowserAssistInterop.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/VAMStorablesCatalogue.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/VAMStorablesCatalogue.cs.hide", 
+      "Custom/Scripts/JayJayWon/UIAssist/ForceDependency.json", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/ExternalButtonListProvider.cs", 
+      "Custom/Scripts/JayJayWon/UIAssist/src/ExternalButtonListProvider.cs.hide"
+   ], 
+   "dependencies" : { 
+      "JayJayWon.AtomStorablesCatalogue.latest" : { 
+         "licenseType" : "CC BY-SA", 
+         "dependencies" : { 
+         }
+      }
+   }, 
+   "customOptions" : { 
+      "preloadMorphs" : "false"
+   }, 
+   "hadReferenceIssues" : "false", 
+   "referenceIssues" : [ 
+   ]
+}

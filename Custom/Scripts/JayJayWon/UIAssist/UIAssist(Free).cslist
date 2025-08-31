@@ -1,0 +1,17 @@
+src/UIAssist.cs
+src/UIAConsts.cs
+src/Enums.cs
+src/Targetting.cs
+src/PluginInterop.cs
+src/UIAStorables.cs
+src/UIAButtonStorables.cs
+src/JSONStorableExtensions.cs
+src/Utils.cs
+src/PluginUI.cs
+src/PluginUIHelp.cs
+src/UIAProfile.cs
+src/GameControlUI.cs
+src/PatreonFeaturesDisabled.cs
+src/BrowserAssistInterop.cs
+src/VAMStorablesCatalogue.cs
+src/ExternalButtonListProvider.cs

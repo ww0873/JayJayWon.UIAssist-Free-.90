@@ -1,0 +1,5 @@
+{
+	"dependency1" : "JayJayWon.AtomStorablesCatalogue.latest:/Saves/PluginData/JayJayWon/UIAssist/AtomStorablesCatalog.json",
+	"dependency2" : "JayJayWon.AtomStorablesCatalogue.latest:/Saves/PluginData/JayJayWon/UIAssist/PersonStorablesCatalog.json"
+	"dependency3" : "JayJayWon.AtomStorablesCatalogue.latest:/Saves/PluginData/JayJayWon/UIAssist/CoreControlStorablesCatalog.json"
+}
